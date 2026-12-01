@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/lixaster/Custom_OpenClash_Rules
 # SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1334
+# TOTAL: 1366
 
 payload:
   - DOMAIN-KEYWORD,m-team
@@ -11,10 +11,12 @@ payload:
   - DOMAIN-SUFFIX,0044696.com
   - DOMAIN-SUFFIX,028zk01.net
   - DOMAIN-SUFFIX,03241119.xyz
+  - DOMAIN-SUFFIX,03917003.com
   - DOMAIN-SUFFIX,04805545.com
   - DOMAIN-SUFFIX,0734cn.top
   - DOMAIN-SUFFIX,0759mall.com
   - DOMAIN-SUFFIX,08137tabw.com
+  - DOMAIN-SUFFIX,09517260.com
   - DOMAIN-SUFFIX,10fuzhu.com
   - DOMAIN-SUFFIX,10laodian.com
   - DOMAIN-SUFFIX,112114.eu.org
@@ -27,6 +29,7 @@ payload:
   - DOMAIN-SUFFIX,1335273.com
   - DOMAIN-SUFFIX,14590562.com
   - DOMAIN-SUFFIX,153532.com
+  - DOMAIN-SUFFIX,16688.store
   - DOMAIN-SUFFIX,17van.com
   - DOMAIN-SUFFIX,1996999.xyz
   - DOMAIN-SUFFIX,1o057bolbb.com
