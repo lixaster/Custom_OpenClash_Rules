@@ -2,7 +2,7 @@
 name: 刷新 jsDelivr CDN 缓存
 
 on:
-  push:
+  # push:
   workflow_dispatch:
 
 permissions:
