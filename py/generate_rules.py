@@ -16,7 +16,9 @@ REPOSITORY = "lixaster/Custom_OpenClash_Rules"
 BASE_NAMES = (
     "Custom_Direct",
     "Custom_Proxy",
-    "My_",
+    "My_Direct",
+    "My_Proxy",
+    "My_Games",
     # "Steam_CDN",
     # "Encrypted_DNS",
     # "Game_Download_CDN",
