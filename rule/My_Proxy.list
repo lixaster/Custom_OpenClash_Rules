@@ -1,0 +1,40 @@
+# NAME: My_Proxy
+# AUTHOR: lixaster
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# 强制代理列表，来自个人收集
+
+# 常规
+DOMAIN-SUFFIX,synologyupdate.com
+DOMAIN-SUFFIX,synocommunity.com
+DOMAIN-SUFFIX,synologydownload.com
+DOMAIN-SUFFIX,playwright.azureedge.net
+DOMAIN-SUFFIX,lscr.io
+DOMAIN-SUFFIX,blob.core.windows.net
+DOMAIN-SUFFIX,ftp.apnic.net
+DOMAIN-SUFFIX,chariz.com
+DOMAIN-SUFFIX,entware.net
+# 智能家居
+DOMAIN-SUFFIX,home-assistant.io
+DOMAIN-SUFFIX,nodered.org
+DOMAIN-SUFFIX,hacs.xyz
+DOMAIN-SUFFIX,hacs.vip
+# 影音
+DOMAIN-SUFFIX,anilist.co
+DOMAIN-SUFFIX,fanart.tv
+DOMAIN-SUFFIX,movie-pilot.org
+# DNS泄露检测
+DOMAIN-SUFFIX,browserleaks.org
+DOMAIN-SUFFIX,browserleaks.net
+DOMAIN-SUFFIX,browserleaks.com
+# Docker
+DOMAIN-SUFFIX,daocloud.io
+DOMAIN-SUFFIX,daocloud.vip
+DOMAIN-SUFFIX,dockerhub.azk8s.cn
+DOMAIN-SUFFIX,docker.jianmuhub.com
+DOMAIN-SUFFIX,beget.com
+DOMAIN-SUFFIX,beget.ru
+DOMAIN-SUFFIX,timeweb.cloud
+DOMAIN-SUFFIX,noohub.ru
+# Android
+DOMAIN,apt.izzysoft.de
+

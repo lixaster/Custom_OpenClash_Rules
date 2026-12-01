@@ -87,7 +87,7 @@ DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN-SUFFIX,dell.com
 
 # MicroSoft Rewards
-DOMAIN-SUFFIX,rewards.bing.com
+#DOMAIN-SUFFIX,rewards.bing.com
 
 # FLiNG Trainer
 DOMAIN-SUFFIX,flingtrainer.com

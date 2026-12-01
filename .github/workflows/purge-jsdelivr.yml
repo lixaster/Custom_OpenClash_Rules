@@ -49,7 +49,7 @@ concurrency:
 jobs:
   purge-jsdelivr:
     # Only the owning repository operates this cache.
-    if: github.repository == 'Lixaster/Custom_OpenClash_Rules'
+    if: github.repository == 'lixaster/Custom_OpenClash_Rules'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     outputs:

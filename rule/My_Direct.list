@@ -1,0 +1,29 @@
+# NAME: My_Direct
+# AUTHOR: lixaster
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# 强制代理列表，来自个人收集
+
+# 常规
+DOMAIN-SUFFIX,hdkylin.com
+DOMAIN-SUFFIX,nvidia.com
+DOMAIN-SUFFIX,jsdelivr.net
+# 沉浸式翻译
+DOMAIN-SUFFIX,immersivetranslate.com
+# NAS
+DOMAIN-SUFFIX,synology.com
+DOMAIN-SUFFIX,synology.cn
+DOMAIN-SUFFIX,quickconnect.to
+DOMAIN-SUFFIX,quickconnect.cn
+# Steam直连下载
+DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,steamcontent.com
+# Movie-Pilot搜刮接口(直连)
+DOMAIN-SUFFIX,trace.moe
+DOMAIN-SUFFIX,acoustid.org
+DOMAIN-SUFFIX,theaudiodb.com
+DOMAIN-SUFFIX,lrclib.net
+DOMAIN-SUFFIX,api.amll.dev
+# PT
+DST-PORT,7777
+DST-PORT,51222
+DST-PORT,51666

@@ -1,0 +1,15 @@
+# NAME: My_Games
+# AUTHOR: lixaster
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# 强制代理列表，来自个人收集
+
+DOMAIN-SUFFIX,cdpred.services
+DOMAIN-SUFFIX,cdprojektred.com
+DOMAIN-SUFFIX,gamebanana.com
+DOMAIN-SUFFIX,3ds.guide
+DOMAIN-SUFFIX,3ds.hacks.guide
+DOMAIN-SUFFIX,universal-team.net
+DOMAIN-SUFFIX,curl.se
+DOMAIN-SUFFIX,nintendowifi.net
+DOMAIN-SUFFIX,gamer520.com
+DOMAIN-SUFFIX,gamers520.com

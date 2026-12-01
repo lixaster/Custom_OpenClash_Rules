@@ -12,10 +12,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 
-REPOSITORY = "Aethersailor/Custom_OpenClash_Rules"
+REPOSITORY = "lixaster/Custom_OpenClash_Rules"
 BASE_NAMES = (
     "Custom_Direct",
     "Custom_Proxy",
+    "My_",
     # "Steam_CDN",
     # "Encrypted_DNS",
     # "Game_Download_CDN",
