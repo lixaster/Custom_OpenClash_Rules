@@ -13,6 +13,9 @@ on:
     paths:
       - 'rule/Custom_Direct.list'
       - 'rule/Custom_Proxy.list'
+      - 'rule/My_Direct.list'
+      - 'rule/My_Proxy.list'
+      - 'rule/My_Games.list'
       # - 'rule/Steam_CDN.list'
       # - 'rule/Encrypted_DNS.list'
       # - 'rule/Game_Download_CDN.list'
