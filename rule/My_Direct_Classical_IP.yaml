@@ -1,0 +1,9 @@
+# Generated from rule/My_Direct.list
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Direct.list
+# TOTAL: 3
+
+payload:
+  - DST-PORT,51222
+  - DST-PORT,51666
+  - DST-PORT,7777

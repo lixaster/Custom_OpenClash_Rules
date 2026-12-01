@@ -1,11 +1,16 @@
+# Generated from rule/My_Games.list
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Games.list
+# TOTAL: 10
+
 payload:
-  - '+.cdpred.services'
-  - '+.cdprojektred.com'
-  - '+.gamebanana.com'
   - '+.3ds.guide'
   - '+.3ds.hacks.guide'
-  - '+.universal-team.net'
+  - '+.cdpred.services'
+  - '+.cdprojektred.com'
   - '+.curl.se'
-  - '+.nintendowifi.net'
+  - '+.gamebanana.com'
   - '+.gamer520.com'
   - '+.gamers520.com'
+  - '+.nintendowifi.net'
+  - '+.universal-team.net'

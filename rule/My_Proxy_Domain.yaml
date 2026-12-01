@@ -1,35 +1,34 @@
+# Generated from rule/My_Proxy.list
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Proxy.list
+# TOTAL: 28
+
 payload:
-  # 常规
-  - '+.synologyupdate.com'
-  - '+.synocommunity.com'
-  - '+.synologydownload.com'
-  - '+.playwright.azureedge.net'
-  - '+.lscr.io'
-  - '+.blob.core.windows.net'
-  - '+.ftp.apnic.net'
-  - '+.chariz.com'
-  - '+.entware.net'
-  # 智能家居
-  - '+.home-assistant.io'
-  - '+.nodered.org'
-  - '+.hacs.xyz'
-  - '+.hacs.vip'
-  # 影音
   - '+.anilist.co'
-  - '+.fanart.tv'
-  - '+.movie-pilot.org'
-  # DNS泄露检测
-  - '+.browserleaks.org'
-  - '+.browserleaks.net'
-  - '+.browserleaks.com'
-  # Docker
-  - '+.daocloud.io'
-  - '+.daocloud.vip'
-  - '+.dockerhub.azk8s.cn'
-  - '+.docker.jianmuhub.com'
   - '+.beget.com'
   - '+.beget.ru'
-  - '+.timeweb.cloud'
+  - '+.blob.core.windows.net'
+  - '+.browserleaks.com'
+  - '+.browserleaks.net'
+  - '+.browserleaks.org'
+  - '+.chariz.com'
+  - '+.daocloud.io'
+  - '+.daocloud.vip'
+  - '+.docker.jianmuhub.com'
+  - '+.dockerhub.azk8s.cn'
+  - '+.entware.net'
+  - '+.fanart.tv'
+  - '+.ftp.apnic.net'
+  - '+.hacs.vip'
+  - '+.hacs.xyz'
+  - '+.home-assistant.io'
+  - '+.lscr.io'
+  - '+.movie-pilot.org'
+  - '+.nodered.org'
   - '+.noohub.ru'
-  # Android
+  - '+.playwright.azureedge.net'
+  - '+.synocommunity.com'
+  - '+.synologydownload.com'
+  - '+.synologyupdate.com'
+  - '+.timeweb.cloud'
   - 'apt.izzysoft.de'

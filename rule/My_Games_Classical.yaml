@@ -1,0 +1,16 @@
+# Generated from rule/My_Games.list
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Games.list
+# TOTAL: 10
+
+payload:
+  - DOMAIN-SUFFIX,3ds.guide
+  - DOMAIN-SUFFIX,3ds.hacks.guide
+  - DOMAIN-SUFFIX,cdpred.services
+  - DOMAIN-SUFFIX,cdprojektred.com
+  - DOMAIN-SUFFIX,curl.se
+  - DOMAIN-SUFFIX,gamebanana.com
+  - DOMAIN-SUFFIX,gamer520.com
+  - DOMAIN-SUFFIX,gamers520.com
+  - DOMAIN-SUFFIX,nintendowifi.net
+  - DOMAIN-SUFFIX,universal-team.net
