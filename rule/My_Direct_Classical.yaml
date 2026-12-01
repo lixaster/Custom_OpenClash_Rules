@@ -1,0 +1,24 @@
+# Generated from rule/My_Direct.list
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Direct.list
+# TOTAL: 18
+
+payload:
+  - DOMAIN-SUFFIX,acoustid.org
+  - DOMAIN-SUFFIX,api.amll.dev
+  - DOMAIN-SUFFIX,hdkylin.com
+  - DOMAIN-SUFFIX,immersivetranslate.com
+  - DOMAIN-SUFFIX,jsdelivr.net
+  - DOMAIN-SUFFIX,lrclib.net
+  - DOMAIN-SUFFIX,nvidia.com
+  - DOMAIN-SUFFIX,quickconnect.cn
+  - DOMAIN-SUFFIX,quickconnect.to
+  - DOMAIN-SUFFIX,steamcontent.com
+  - DOMAIN-SUFFIX,steamserver.net
+  - DOMAIN-SUFFIX,synology.cn
+  - DOMAIN-SUFFIX,synology.com
+  - DOMAIN-SUFFIX,theaudiodb.com
+  - DOMAIN-SUFFIX,trace.moe
+  - DST-PORT,51222
+  - DST-PORT,51666
+  - DST-PORT,7777
