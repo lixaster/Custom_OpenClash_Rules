@@ -1,0 +1,37 @@
+{
+  "repository": "Lixaster/Custom_OpenClash_Rules",
+  "branch": "main",
+  "ref_aliases": [
+    "main"
+  ],
+  "public_roots": [
+    "cfg",
+    "icon",
+    "overwrite",
+    "rule",
+    "script",
+    "shell"
+  ],
+  "deferred_sources": [
+    "rule/Custom_Direct.list",
+    "rule/Custom_Proxy.list"
+  ],
+  "snapshot_deferred_inputs": [
+    "py/generate_rules.py",
+    "cfg/Custom_Clash.ini"
+  ],
+  "generated_suffixes": [
+    "Domain.yaml",
+    "Domain.mrs",
+    "IP.yaml",
+    "IP.mrs",
+    "Classical.yaml",
+    "Classical_IP.yaml",
+    "Classical_Port.yaml"
+  ],
+  "excluded_prefixes": [
+    "overwrite/OpenClash_Overwrite"
+  ],
+  "excluded_path_parts": [],
+  "excluded_basenames": []
+}

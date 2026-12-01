@@ -16,10 +16,10 @@ REPOSITORY = "Aethersailor/Custom_OpenClash_Rules"
 BASE_NAMES = (
     "Custom_Direct",
     "Custom_Proxy",
-    "Steam_CDN",
-    "Encrypted_DNS",
-    "Game_Download_CDN",
-    "Tailscale_STUN",
+    # "Steam_CDN",
+    # "Encrypted_DNS",
+    # "Game_Download_CDN",
+    # "Tailscale_STUN",
 )
 GAME_RULE_DIRECTORY = Path("rule/game_rule")
 GENERATED_HEADER_PREFIX = "# Generated from "
