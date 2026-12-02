@@ -1,7 +1,7 @@
 # Generated from rule/My_Proxy.list
 # REPO: https://github.com/lixaster/Custom_OpenClash_Rules
 # SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Proxy.list
-# TOTAL: 28
+# TOTAL: 29
 
 payload:
   - DOMAIN,apt.izzysoft.de
@@ -19,6 +19,7 @@ payload:
   - DOMAIN-SUFFIX,dockerhub.azk8s.cn
   - DOMAIN-SUFFIX,entware.net
   - DOMAIN-SUFFIX,fanart.tv
+  - DOMAIN-SUFFIX,forum.k9mail.app
   - DOMAIN-SUFFIX,ftp.apnic.net
   - DOMAIN-SUFFIX,hacs.vip
   - DOMAIN-SUFFIX,hacs.xyz
