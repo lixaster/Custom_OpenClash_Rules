@@ -55,8 +55,6 @@ jobs:
     outputs:
       before_sha: ${{ steps.range.outputs.before }}
       after_sha: ${{ steps.range.outputs.after }}
-      worker_deployable: ${{ steps.worker-plan.outputs.worker_deployable }}
-      worker_plan_reason: ${{ steps.worker-plan.outputs.worker_plan_reason }}
     defaults:
       run:
         shell: bash
