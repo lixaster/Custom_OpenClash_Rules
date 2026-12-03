@@ -1,0 +1,14 @@
+# Generated from rule/My_XX.list
+# REPO: https://github.com/lixaster/Custom_OpenClash_Rules
+# SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_XX.list
+# TOTAL: 8
+
+payload:
+  - '+.dfyywnzli.cc'
+  - '+.hdylxmbk.cc'
+  - '+.hgai15.com'
+  - '+.huang-guo.pages.dev'
+  - '+.huangguo88.pages.dev'
+  - '+.huangguoai.ai'
+  - '+.huangguoai.pages.dev'
+  - '+.huangguotv.github.io'
