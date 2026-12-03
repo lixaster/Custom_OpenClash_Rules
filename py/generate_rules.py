@@ -19,7 +19,8 @@ BASE_NAMES = (
     "My_Direct",
     "My_Proxy",
     "My_Games",
-    # "Steam_CDN",
+    "My_XX",
+    "Steam_CDN",
     # "Encrypted_DNS",
     # "Game_Download_CDN",
     # "Tailscale_STUN",
@@ -29,9 +30,9 @@ GENERATED_HEADER_PREFIX = "# Generated from "
 GENERATED_YAML_SUFFIXES = (
     "Domain.yaml",
     "IP.yaml",
-    "Classical.yaml",
+    # "Classical.yaml",
     "Classical_IP.yaml",
-    "Classical_Port.yaml",
+    # "Classical_Port.yaml",
 )
 GENERATED_MRS_SUFFIXES = ("Domain.mrs", "IP.mrs")
 
@@ -148,11 +149,11 @@ def textual_outputs(root: Path) -> tuple[dict[Path, str], dict[Path, tuple[str, 
             "Classical": (family.classical, False),
             "Classical_IP": (family.classical_ip, False),
         }
-        if source == Path("rule/Custom_Direct.list"):
-            variants["Classical_Port"] = (family.ports, False)
-        elif source == Path("rule/Tailscale_STUN.list"):
-            # This list supplies addresses; consuming rules select protocol and port.
-            variants = {"IP": (family.ip, True)}
+        # if source == Path("rule/Custom_Direct.list"):
+        #     variants["Classical_Port"] = (family.ports, False)
+        # elif source == Path("rule/Tailscale_STUN.list"):
+        #     # This list supplies addresses; consuming rules select protocol and port.
+        #     variants = {"IP": (family.ip, True)}
 
         for suffix, (payload, quoted) in variants.items():
             relative = source.parent / f"{base_name}_{suffix}.yaml"
