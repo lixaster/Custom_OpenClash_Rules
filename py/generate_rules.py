@@ -146,9 +146,11 @@ def textual_outputs(root: Path) -> tuple[dict[Path, str], dict[Path, tuple[str, 
         variants = {
             "Domain": (family.domain, True),
             "IP": (family.ip, True),
-            "Classical": (family.classical, False),
+            # 目前不需要Classical，移除
+            # "Classical": (family.classical, False),
             "Classical_IP": (family.classical_ip, False),
         }
+        # 以下不需要，移除
         # if source == Path("rule/Custom_Direct.list"):
         #     variants["Classical_Port"] = (family.ports, False)
         # elif source == Path("rule/Tailscale_STUN.list"):
