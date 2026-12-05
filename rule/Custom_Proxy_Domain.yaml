@@ -1,7 +1,13 @@
 # Generated from rule/Custom_Proxy.list
+<<<<<<< HEAD
 # REPO: https://github.com/lixaster/Custom_OpenClash_Rules
 # SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/Custom_Proxy.list
 # TOTAL: 17
+=======
+# REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
+# SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Proxy.list
+# TOTAL: 20
+>>>>>>> Aethersailor/main
 
 payload:
   - '+.7pzzv.us'
@@ -21,3 +27,6 @@ payload:
   - '+.services.googleapis.cn'
   - '+.stun.playstation.net'
   - '+.xn--ngstr-lra8j.com'
+  - 'tailscale.com'
+  - 'ts.net'
+  - 'www.tailscale.com'
