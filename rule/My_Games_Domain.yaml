@@ -1,7 +1,7 @@
 # Generated from rule/My_Games.list
 # REPO: https://github.com/lixaster/Custom_OpenClash_Rules
 # SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Games.list
-# TOTAL: 10
+# TOTAL: 8
 
 payload:
   - '+.3ds.guide'
@@ -10,7 +10,5 @@ payload:
   - '+.cdprojektred.com'
   - '+.curl.se'
   - '+.gamebanana.com'
-  - '+.gamer520.com'
-  - '+.gamers520.com'
   - '+.nintendowifi.net'
   - '+.universal-team.net'
