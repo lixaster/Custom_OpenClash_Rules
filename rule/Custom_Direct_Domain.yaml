@@ -1,13 +1,7 @@
 # Generated from rule/Custom_Direct.list
-<<<<<<< HEAD
 # REPO: https://github.com/lixaster/Custom_OpenClash_Rules
 # SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1470
-=======
-# REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
-# SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1552
->>>>>>> Aethersailor/main
+# TOTAL: 1551
 
 payload:
   - '+.00333118.com'
