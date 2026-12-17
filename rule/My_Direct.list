@@ -17,7 +17,7 @@ DOMAIN-SUFFIX,quickconnect.cn
 # Steam直连下载
 DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamcontent.com
-# Movie-Pilot搜刮接口(直连)
+# Movie-Pilot搜刮直连接口
 DOMAIN-SUFFIX,trace.moe
 DOMAIN-SUFFIX,acoustid.org
 DOMAIN-SUFFIX,theaudiodb.com
