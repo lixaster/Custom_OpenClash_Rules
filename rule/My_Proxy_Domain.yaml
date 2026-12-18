@@ -1,7 +1,7 @@
 # Generated from rule/My_Proxy.list
 # REPO: https://github.com/lixaster/Custom_OpenClash_Rules
 # SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Proxy.list
-# TOTAL: 29
+# TOTAL: 25
 
 payload:
   - '+.anilist.co'
@@ -12,10 +12,6 @@ payload:
   - '+.browserleaks.net'
   - '+.browserleaks.org'
   - '+.chariz.com'
-  - '+.daocloud.io'
-  - '+.daocloud.vip'
-  - '+.docker.jianmuhub.com'
-  - '+.dockerhub.azk8s.cn'
   - '+.entware.net'
   - '+.fanart.tv'
   - '+.forum.k9mail.app'
