@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,ftp.apnic.net
 DOMAIN-SUFFIX,chariz.com
 DOMAIN-SUFFIX,entware.net
 DOMAIN-SUFFIX,forum.k9mail.app
+DOMAIN-SUFFIX,armbian.com
 # 智能家居
 DOMAIN-SUFFIX,home-assistant.io
 DOMAIN-SUFFIX,nodered.org
