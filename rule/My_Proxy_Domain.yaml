@@ -1,10 +1,11 @@
 # Generated from rule/My_Proxy.list
 # REPO: https://github.com/lixaster/Custom_OpenClash_Rules
 # SOURCE: https://github.com/lixaster/Custom_OpenClash_Rules/blob/main/rule/My_Proxy.list
-# TOTAL: 25
+# TOTAL: 26
 
 payload:
   - '+.anilist.co'
+  - '+.armbian.com'
   - '+.beget.com'
   - '+.beget.ru'
   - '+.blob.core.windows.net'
